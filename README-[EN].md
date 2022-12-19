@@ -1,6 +1,6 @@
 # genshin_impact_assistant 
 
-The multi-functional original gods automatic auxiliary operation, including automatic combat, automatic brush domain. Don't need to original god every day half an hour to clear physical strength (*´▽｀)ノノ
+The multi-functional genshin automatic auxiliary operation, including automatic combat, automatic brush domain. Don't need to genshin  every day half an hour to clear physical strength (*´▽｀)ノノ
 
 # Introduction
 
@@ -23,145 +23,130 @@ For other settings see [Introduction to automatic combat aids].(combat_assi_en).
 3. Once in the secret world, switch the FlowMode to AutoDomain in the GUI and wait for the module to be imported.
 4. Press the `[' key to start/stop the function. This can be changed in `keymap.json`.
 
-- 注意阅读[domain_assi.md](domain_assi_en)中的注意事项.
+- Read the notes in [domain_assi.md](domain_assi_en).
 
-其他设置参见[自动秘境辅助介绍](domain_assi_en).
+For other settings, see [Introduction to automatic secret assistance](domain_assi_en).
 
-### 3. [自动采集辅助](collector_assi_en)
+### 3. [Auto Collector Assist](collector_assi_en)
 
-<strong>注:测试中功能</strong>
+<strong>Note: Function under test</strong>
 
-- 在GUI中将FlowMode切换到AutoCollector，等待模块导入
+- Switch the FlowMode to AutoCollector in the GUI and wait for the module to be imported
 
-- 按下`[`键启动/停止功能。可在`keymap.json`中更改。
+- Press the `[ ` key to start/stop the function. Can be changed in `keymap.json`.
 
-- 注意阅读[collector_assi.md](collector_assi_en)中的注意事项.
+- Be careful to read the notes in [collector_assi.md](collector_assi_en).
 
-其他设置参见[自动采集辅助介绍](collector_assi_en).
+For other settings see [Introduction to automatic collection assistance](collector_assi_en).
 
-## 更新路线图
+## Updating the Roadmap
 
-[路线图](update_note.md)
+[Roadmap](update_note.md)
 
-## 使用方法
+## How to use
 
-### 快速安装
+### Quick installation
 
-请参见[GIA Launcher自动安装器使用方法](doc/install.md).
+See [How to use the GIA Launcher automatic installer](doc/install.md).
 
-### 从源代码构建
+### Building from source
 
-#### 安装
+#### Installation
 
-<strong>注意: 这里是从源代码运行,需要一定编程基础.快速使用请参见:</strong>
+<strong>Note: This is run from source code and requires some programming skills. For a quick overview, see:</strong>
 
-<strong>[GIA Launcher自动安装器使用方法](doc/install.md)</strong>
-要求:
+<strong>[How to use the GIA Launcher Auto Installer](doc/install.md)</strong>
+Request:
 
-- <strong>！！！ 重要修改 ！！！ python版本 3.7.6 (因为py3.9bug实在是太多了).</strong>
-- python版本[3.7.6](https://www.python.org/downloads/release/python-376/).
+- python version[3.7.6](https://www.python.org/downloads/release/python-376/).
 - [git](https://git-scm.com/download/win).
-- <strong>使用管理员权限打开命令提示符和你的代码编写器(IDE)!!!</strong>
+- <strong>Open the command prompt and your code writer (IDE) with administrator privileges!!!</strong>
 
-1. 输入以下命令以完成源码和依赖的下载:
+1. Enter the following command to complete the download of the source code and dependencies:
 
    ```shell
    git clone https://github.com/infstellar/genshin_impact_assistant.git&cd genshin_impact_assistant&python setup.py install
    ```
 
-2. 输入以下命令运行程序:
+2. Type the following command to run the program:
 
    ```shell
    python genshin_assistant.py
    ```
 
-#### 更新
+#### Update
 
-提供两种方法更新:
+Two methods of updating are provided:
 
-- 使用setup.py更新:
+- Update with setup.py:
    ```shell
    python setup.py update
    ```
-- 使用git pull更新:
+- Update with git pull:
    ```shell
    git pull
    ```
 
-<strong>注意: 这里是从源代码运行,需要一定编程基础.快速使用请参见:</strong>
+### Genshin Window Settings
 
-<strong>[GIA Launcher自动安装器使用方法](doc/install.md)</strong>
+- You need to run the program after the original god has started.
 
-### 原神窗口设置
+- Protokami needs to be run in a 1080p window (full screen is fine) with anti-aliasing set to SMAA, medium or above.
 
-- 需要在原神启动后再运行程序.
+- The focus of the window should be on the original God window at all times.
 
-- 原神需要以1080p窗口化运行(全屏也可以),设置抗锯齿为SMAA,中或以上特效.
+### How to use the GUI
 
-- 窗口焦点应全程在原神窗口上.
+#### main window
 
-### GUI使用方法
+- Click the main button to enter
 
-#### main窗口
+- FlowMode：Select the currently enabled function
 
-- 点击main按钮进入
+- Log：Output logs
 
-- FlowMode：选择当前启用的功能
+#### setting window
 
-- Log：输出日志
+- Click on the setting button to enter
 
-#### setting窗口
+- Select the corresponding config in the drop-down list and configure it.
 
-- 点击setting按钮进入
+### config settings
 
-- 在下拉列表中选择对应的config，进行配置。
+Refer to [config settings](. /doc/config.md).
 
-### config设置
+## Performance requirements
 
-参考[config设置](./doc/config.md).
+- This application requires at least `2.5G RAM` and `6G storage`.
 
-### 为什么文件这么多
+## Acknowledgements
 
-神奇的python需要打包所有运行环境到一起才能启动 实际上是个python虚拟机 T_T
+### Open Source Library
 
-## 性能需求
-
-- 此程序至少需要`2.5G内存`与`6G存储空间`.
-
-## 鸣谢
-
-### 开源库
-
-#### 特别感谢
+#### Special thanks
 
 - [原神-基于图像算法的坐标定位 GenshinImpact AutoTrack DLL](https://github.com/GengGode/GenshinImpact_AutoTrack_DLL)
 
 - [空荧酒馆原神地图 kongying-tavern/yuan-shen-map](https://github.com/kongying-tavern/yuan-shen-map)
 
-#### 开源库调用
+#### Open source library
 
 - [opencv](https://github.com/opencv/opencv)
 - [paddleocr](https://github.com/PaddlePaddle/PaddleOCR)
 - [yolox](https://github.com/Megvii-BaseDetection/YOLOX)
 - [pyinstaller](https://github.com/pyinstaller/pyinstaller)
 
-#### 其他
+#### Others
 
-- [Alas 参考了自动安装与一些实现](https://github.com/LmeSzinc/AzurLaneAutoScript)
-- [GIS 参考了自动战斗脚本的格式](https://github.com/phonowell/genshin-impact-script)
+- [Alas Reference is made to the automatic installation with some implementations](https://github.com/LmeSzinc/AzurLaneAutoScript)
+- [GIS Reference to the format of the automatic battle script](https://github.com/phonowell/genshin-impact-script)
 
-### 贡献/参与者
+### Contributions/participants
 
-- 数据集标注,测试: [nɡ.](https://space.bilibili.com/396023811)
+- Data set annotation, testing: [nɡ.](https://space.bilibili.com/396023811)
 
-## 声明
+## Advertisement
 
-- 本软件开源免费,仅供学习交流使用,请勿用于非法用途.使用本软件进行代练的商家所收取的费用均为商家的人工/设备费用,产生的<strong>
-任何问题</strong>与本软件无关.
+QQ team:[901372518](https://jq.qq.com/?_wv=1027&k=YLTrqlzX)
 
-## 广告
-
-qq群:[901372518](https://jq.qq.com/?_wv=1027&k=YLTrqlzX)
-
-开发者交流群:[680029885](https://jq.qq.com/?_wv=1027&k=CGuTvCXU)
-(请确保你已经会使用git以及github)
+developer QQ team:[680029885](https://jq.qq.com/?_wv=1027&k=CGuTvCXU)
